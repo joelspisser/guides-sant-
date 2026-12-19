@@ -1,2 +1,2 @@
-# guides-sant-
+# guides-sante-
 Application web interactive Les Guides Santé
